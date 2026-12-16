@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="progact2/progact2.vcxproj" Id="b508ebfe-6a6b-4f27-9d3f-a7fabc016f06" />
+</Solution>
